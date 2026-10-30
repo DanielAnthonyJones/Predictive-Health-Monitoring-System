@@ -31,4 +31,4 @@ What I did on a given day. Aim is to be short and quick
 - Reviewing tools
 
 **30/10/2026**
--
+- Created initial EDA notebook and cleaned the data a little bit
