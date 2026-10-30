@@ -129,3 +129,52 @@ SDG 10 reducing inequalities also but mainly SDG 3
 
 https://idf.org/about-diabetes/facts-figures/
 https://www.diabetes.org.uk/about-us/about-the-charity/our-strategy/statistics/by-area
+
+
+## 30/10/2026
+
+After reviewing a lot of literature relating to diabetes, diabetes and ML, validation of different models, wearable device data studies, I am initially chosing to keep
+the variables below, however the list can still change.
+
+- WTKG3 - Computed Weight in Kilograms
+- HTM4 - Computed Height in Meters
+- _BMI5 - Computed body mass index
+- _TOTINDA - Adults who reported doing physical activity or exercise during the past 30 days other than their regular job
+- _SMOKER3 - Four-level smoker status: Everyday smoker, Someday smoker, Former smoker, Non-smoker
+- _RACEGR3 - Five-level race/ethnicity category
+- _SEX - Calculated sex variable
+- _FRUTSU1 - Total fruits consumed per day
+- _VEGESU1 - Total vegetables consumed per day
+- _DRNKWK3 - Computed number of drinks of alcohol beverages per week
+- _RFDRHV9 - Heavy Alcohol Consumption Calculated Variable
+- _AGE80 - Imputed Age value collapsed above 80
+- MENTHLTH - Number of Days Mental Health Not Good
+- PHYSHLTH - Number of Days Physical Health Not Good
+- SLEPTIM1 - How Much Time Do You Sleep
+- ECIGNOW3 - Do you now use e-cigarettes, or vaping products every day, some days, or not at all?
+
+Access related variables
+
+- _HLTHPL2 - Have any health insurance
+- MEDCOST1 - Could Not Afford To See Doctor
+- EDUCA - Education Level
+- INCOME3 - Income Level
+
+- CHECKUP1 - Length of time since last routine checkup
+- PERSDOC3 - Have Personal Health Care Provider?
+- _URBSTAT - Urban/Rural Status
+- QSTLANG - Language identifier
+
+100% not inputs
+
+- DIABETE4 - (Ever told) you had diabetes
+- DIABAGE4 - Age When First Told You Had Diabetes
+- DIABTYPE - What type of diabetes do you have?
+- INSULIN1 - Now Taking Insulin
+- PREGNANT - Pregnancy Status
+
+Survey design (not inputs)
+- _LLCPWT - Final weight
+- _STSTR - Sample Design Stratification Variable
+- _PSU - Primary Sampling Unit
+- _STATE - State FIPS Code
