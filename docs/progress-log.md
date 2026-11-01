@@ -32,3 +32,13 @@ What I did on a given day. Aim is to be short and quick
 
 **30/10/2026**
 - Created initial EDA notebook and cleaned the data a little bit
+
+**31/10/2026**
+
+- Work on poster
+
+**1/11/2026**
+
+- Complete ethics form, gen ai declaration
+- Draft consent form and information sheet for dashboard testing
+- Finalised poster (hopefully)
