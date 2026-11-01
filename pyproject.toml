@@ -6,6 +6,7 @@ readme = "README.md"
 description = "Predicting diabetes risk with ethical machine learning using a cross platform dashboard"
 dependencies = [
     "matplotlib>=3.11.2",
+    "nbformat>=4.2.0",
     "numpy>=2.5.4",
     "pandas>=3.0.6",
     "plotly>=7.1.0",
