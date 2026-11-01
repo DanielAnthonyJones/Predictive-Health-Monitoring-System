@@ -1,3 +1,5 @@
+# <span style="color:red"> Research prototype, not medical advice, not for clinical use</span>
+
 # Predictive-Health-Monitoring-System
 A project for an app prediciting and monitoring risk of diabetes and potentially further health conditions.
 
