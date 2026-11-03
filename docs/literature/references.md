@@ -29,6 +29,7 @@ scikit-learn - https://github.com/scikit-learn/scikit-learn/tree/main/doc/logos
 Matplotlib - https://github.com/matplotlib/matplotlib/tree/main/doc/_static
 Plotly - https://plotly.com/brand-guidelines/
 SHAP - https://github.com/shap/shap
+Streamlit- https://streamlit.io/brand
 FastAPI - https://github.com/fastapi/fastapi/tree/master/docs/en/docs/img
 Hugging Face - https://huggingface.co/datasets/huggingface/brand-assets/tree/main
 uv - https://brandpad.io/astral
