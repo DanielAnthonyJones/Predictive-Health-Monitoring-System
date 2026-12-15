@@ -2,7 +2,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from health_monitor.eda import REQUIRED_COLS, validate_columns
+from health_monitor.cleaning import validate_columns
+from health_monitor.constants import REQUIRED_COLS
 
 
 @pytest.fixture
