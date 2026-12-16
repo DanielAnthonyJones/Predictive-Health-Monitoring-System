@@ -1,3 +1,5 @@
+TARGET_VAR = "diabetes_ever_told"
+
 REQUIRED_COLS = [
     "WTKG3",
     "HTM4",
@@ -10,6 +12,7 @@ REQUIRED_COLS = [
     "_VEGESU1",
     "_DRNKWK3",
     "_AGE80",
+    "_AGEG5YR",
     "MENTHLTH",
     "PHYSHLTH",
     "SLEPTIM1",
@@ -38,6 +41,7 @@ CATEGORICAL_COLS = [
     "_SMOKER3",
     "_RACEGR3",
     "_SEX",
+    "_AGEG5YR",
     "ECIGNOW3",
     "_HLTHPL2",
     "MEDCOST1",
@@ -66,6 +70,7 @@ RENAME_COLS_DICT = {
     "_VEGESU1": "vegetables_per_day",
     "_DRNKWK3": "alcohol_drinks_per_week",
     "_AGE80": "age",
+    "_AGEG5YR": "age_imputed",
     "MENTHLTH": "poor_mental_health_days",
     "PHYSHLTH": "poor_physical_health_days",
     "SLEPTIM1": "sleep_hours",
@@ -98,6 +103,7 @@ CATEGORICAL_COLS_RENAMED = [
     "smoker_status",
     "race_ethnicity",
     "sex",
+    "age_imputed",
     "ecig_use",
     "has_health_insurance",
     "could_not_afford_doctor",
@@ -111,3 +117,44 @@ CATEGORICAL_COLS_RENAMED = [
     "diabetes_type",
     "taking_insulin",
 ]
+
+CLEAN_COLS = [
+    "weight_kg",
+    "height_m",
+    "bmi",
+    "physical_activity_past_30d",
+    "smoker_status",
+    "race_ethnicity",
+    "sex",
+    "fruit_per_day",
+    "vegetables_per_day",
+    "alcohol_drinks_per_week",
+    "age",
+    "age_imputed",
+    "poor_mental_health_days",
+    "poor_physical_health_days",
+    "sleep_hours",
+    "ecig_use",
+    # Access related
+    "has_health_insurance",
+    "could_not_afford_doctor",
+    "education_level",
+    "income_level",
+    "time_since_last_checkup",
+    "has_personal_doctor",
+    "urban_rural",
+    "survey_language",
+    # Not inputs: diabetes outcome and related
+    "diabetes_ever_told",
+    # Survey design: not inputs
+    "survey_weight",
+    "strata",
+    "primary_sampling_unit",
+    "state_fips",
+]
+
+FEATURE_COLS = [
+    "weight_kg",
+]
+
+TARGET_VARIABLE = "diabetes_ever_told"

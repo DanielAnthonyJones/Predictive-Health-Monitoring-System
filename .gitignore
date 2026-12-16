@@ -6,9 +6,6 @@ data/processed/
 models/*
 !models/.gitkeep
 
-# Outputs
-outputs/
-
 # Python
 .venv/
 __pycache__/

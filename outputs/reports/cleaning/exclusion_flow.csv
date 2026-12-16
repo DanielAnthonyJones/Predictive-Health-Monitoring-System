@@ -1,0 +1,5 @@
+step,removed,rows,positives,positive_pct
+Raw BRFSS 2025,0,356158,51827,14.55
+"Removed: Target missing, don't know or refused",782,355376,51827,14.58
+Removed: Currently pregnant,1931,353445,51782,14.65
+Removed: Type 1 diabetes and taking insulin,1027,352418,50755,14.4

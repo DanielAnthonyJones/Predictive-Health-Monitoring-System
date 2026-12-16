@@ -3,7 +3,7 @@ import pandas as pd
 import pytest
 
 from health_monitor.cleaning import validate_columns
-from health_monitor.constants import REQUIRED_COLS
+from health_monitor.schema import REQUIRED_COLS
 
 
 @pytest.fixture
