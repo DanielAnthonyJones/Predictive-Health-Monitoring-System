@@ -178,3 +178,9 @@ Survey design (not inputs)
 - _STSTR - Sample Design Stratification Variable
 - _PSU - Primary Sampling Unit
 - _STATE - State FIPS Code
+
+
+## 15/12/2026
+
+- Missing, Not asked, Don't know / Not sure etc. are converted to np.nan during cleaning and will be handled during modelling.
+- Unknown diabetes types are kept as positive cases because type 2 accounts for most adult diabetes cases.
