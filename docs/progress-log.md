@@ -42,3 +42,13 @@ What I did on a given day. Aim is to be short and quick
 - Complete ethics form, gen ai declaration
 - Draft consent form and information sheet for dashboard testing
 - Finalised poster (hopefully)
+
+
+**15/12/2026**
+
+- Started data cleaning notebook
+
+**16/12/2026**
+
+- Finish initial data cleaning notebook and package
+- Add more pytests for cleaning
